@@ -1,3 +1,18 @@
 
+# env files
 .env
+.env.*
+!.env.example
+
+# dependencies
 node_modules/
+
+# logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
